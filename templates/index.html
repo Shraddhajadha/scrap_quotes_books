@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Scraper App</title>
+</head>
+<body>
+
+<h1>📚 Scraped Books</h1>
+<ul>
+{% for book in books %}
+    <li>{{ book.title }} - {{ book.price }}</li>
+{% endfor %}
+</ul>
+
+<hr>
+
+<h1>💬 Scraped Quotes</h1>
+<ul>
+{% for quote in quotes %}
+    <li>"{{ quote.text }}" — {{ quote.author }}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
